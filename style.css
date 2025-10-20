@@ -1,0 +1,28 @@
+h1{
+
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  color:white;
+  text-align: center;
+  text-transform: uppercase;
+
+}
+body{
+    background-color: black;
+}
+p{
+  color: white;
+  text-align: center;
+}
+#one{
+  width: 50%;
+  margin-left: 25%;
+  margin-top: 5%;
+  
+}
+img{
+ border: 5px solid white;
+ margin-bottom: 20px;
+}
